@@ -1,0 +1,75 @@
+
+/* Tampilan Umum */
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    background-color: #f4f6f9;
+}
+
+/* Sidebar */
+.main-sidebar {
+    background-color: #243447;
+}
+
+.brand-link {
+    border-bottom: 1px solid rgba(255,255,255,0.1) !important;
+}
+
+.sidebar .nav-link {
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+/* Menu Aktif */
+.sidebar .nav-link.active {
+    background-color: #2878d0 !important;
+}
+
+/* Konten */
+.content-wrapper {
+    background-color: #f4f6f9;
+}
+
+.content-header h3 {
+    color: #343a40;
+}
+
+/* Card */
+.card {
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.small-box {
+    border-radius: 8px;
+}
+
+/* Tabel */
+.table th {
+    font-weight: 600;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+/* Footer */
+.main-footer {
+    font-size: 13px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .content-wrapper {
+        padding-bottom: 15px;
+    }
+
+    .content-header h3 {
+        font-size: 21px;
+    }
+
+    .small-box h3 {
+        font-size: 25px;
+    }
+}
